@@ -1,0 +1,129 @@
+.results-container {
+  width: 100%;
+  max-width: 800px;
+  padding: 2rem;
+  margin-top: 1rem;
+  animation: slideInUp 0.6s ease-out;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.results-header {
+  text-align: center;
+}
+
+.results-header h2 {
+  color: var(--text-main);
+  font-size: 1.8rem;
+}
+
+.location-highlight {
+  color: var(--accent-blue);
+  font-weight: 600;
+}
+
+.safety-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.safety-indicator {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+  transition: all 0.5s ease;
+}
+
+.indicator-ring {
+  width: 90%;
+  height: 90%;
+  border-radius: 50%;
+  background: var(--primary-bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.safety-text {
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Status colors and glow */
+.level-safe {
+  background: linear-gradient(135deg, var(--accent-green) 0%, #008855 100%);
+  box-shadow: 0 0 40px rgba(0, 255, 163, 0.4);
+}
+.level-safe .safety-text { color: var(--accent-green); }
+
+.level-moderate {
+  background: linear-gradient(135deg, var(--accent-yellow) 0%, #aa8800 100%);
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.4);
+}
+.level-moderate .safety-text { color: var(--accent-yellow); }
+
+.level-dangerous {
+  background: linear-gradient(135deg, var(--accent-red) 0%, #aa0022 100%);
+  box-shadow: 0 0 40px rgba(255, 51, 102, 0.4);
+}
+.level-dangerous .safety-text { color: var(--accent-red); }
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.metric-card {
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: rgba(0, 0, 0, 0.3);
+  animation: slideInUp 0.5s ease-out forwards;
+  animation-delay: calc(var(--animation-order) * 0.1s);
+  opacity: 0;
+}
+
+.metric-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metric-value {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.recommendation-panel {
+  padding: 1.5rem;
+  background: rgba(0, 210, 255, 0.05);
+  border-left: 4px solid var(--accent-blue);
+}
+
+.rec-title {
+  color: var(--accent-blue);
+  margin-bottom: 0.5rem;
+}
+
+.rec-text {
+  line-height: 1.6;
+  color: var(--text-main);
+  font-size: 1.05rem;
+}
+
+.fade-in {
+  animation: slideInUp 0.6s ease-out;
+}
